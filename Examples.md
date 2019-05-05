@@ -79,6 +79,7 @@ if ($content === false || $content === null)
   <div id="content"><?=$content?></div>
 </body>
 </html>
+```
 
 # Basic plugins
 ```
