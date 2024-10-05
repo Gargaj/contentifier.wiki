@@ -1,5 +1,5 @@
 # Simple setup
-```
+```php
 <?php
 include_once("contentifier/contentifier.php");
 
@@ -14,7 +14,7 @@ $contentifier->run();
 ```
 
 # Using SQLite
-```
+```php
 <?php
 include_once("contentifier/contentifier.php");
 
@@ -30,7 +30,7 @@ $contentifier->run();
 ```
 
 # Explicit SQL credentials
-```
+```php
 <?php
 include_once("contentifier.min.php");
 
@@ -47,7 +47,7 @@ $contentifier->run();
 ```
 
 # Using a more complex template
-```
+```php
 <?php
 include_once("contentifier/contentifier.php");
 
@@ -62,7 +62,7 @@ $contentifier->run();
 ?>
 ```
 In `template.inc.php`:
-```
+```php
 <?php
 $content = $this->content();
 if ($content === false || $content === null)
@@ -82,7 +82,7 @@ if ($content === false || $content === null)
 ```
 
 # Basic plugins
-```
+```php
 <?php
 include_once("contentifier/contentifier.php");
 
