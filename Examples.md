@@ -99,6 +99,7 @@ class MyPagePlugin extends ContentifierPagePlugin
 
 class MySCPlugin extends ContentifierShortCodePlugin
 {
+  private $contentifier;
   public function __construct($contentifier) { $this->contentifier = $contentifier; }
   public function id() { return "sc"; }
   public function adminmenuitem() { return "SC"; }
